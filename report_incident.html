@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report Incident</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+
+        <h1>🚨 Report New Incident</h1>
+        <p class="subtitle">Smart analysis for faster decision making</p>
+
+        <form method="POST">
+
+            <div class="form-group">
+                <label>Incident Title</label>
+                <input type="text" name="title" placeholder="Server down in region A" required>
+            </div>
+
+            <div class="form-group">
+                <label>Source</label>
+                <select name="source" required>
+                    <option value="">Select Source</option>
+                    <option>Server Monitoring</option>
+                    <option>Customer Support</option>
+                    <option>Payment System</option>
+                    <option>Security Tool</option>
+                </select>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label>Urgency (1-10)</label>
+                    <input type="number" name="urgency" min="1" max="10" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Impact (1-10)</label>
+                    <input type="number" name="impact" min="1" max="10" required>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="form-group">
+                    <label>Affected Users</label>
+                    <input type="number" name="users" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Reliability (1-10)</label>
+                    <input type="number" name="reliability" min="1" max="10" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label>Description</label>
+                <textarea name="description" rows="4" placeholder="Describe the issue..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn">Submit Incident</button>
+
+        </form>
+
+    </div>
+</div>
+
+</body>
+</html>

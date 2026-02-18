@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="dashboard">
+    <h2>Incident Dashboard (Sorted by Priority)</h2>
+
+    {% for incident in incidents %}
+        <div class="card {{ incident.level }}">
+            <h3>{{ incident.title }}</h3>
+            <p><strong>Source:</strong> {{ incident.source }}</p>
+            <p><strong>Priority Score:</strong> {{ incident.score }}</p>
+            <p><strong>Level:</strong> {{ incident.level }}</p>
+            <p><strong>Users Affected:</strong> {{ incident.users }}</p>
+            <p>{{ incident.description }}</p>
+        </div>
+    {% endfor %}
+
+    <a href="{{ url_for('index') }}">Back Home</a>
+</div>
+
+</body>
+</html>

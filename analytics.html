@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Incident Analytics Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>📊 Incident Analytics Dashboard</h1>
+
+    <div class="analytics-container">
+
+        <div class="card">
+            <h2>Total Incidents</h2>
+            <p id="totalCount">0</p>
+        </div>
+
+        <div class="card">
+            <h2>High Priority</h2>
+            <p id="highCount">0</p>
+        </div>
+
+        <div class="card">
+            <h2>Medium Priority</h2>
+            <p id="mediumCount">0</p>
+        </div>
+
+        <div class="card">
+            <h2>Low Priority</h2>
+            <p id="lowCount">0</p>
+        </div>
+
+    </div>
+
+    <div class="source-section">
+        <h2>Incidents by Source</h2>
+        <ul id="sourceList"></ul>
+    </div>
+
+    <div class="nav-btn">
+        <a href="dashboard.html">⬅ Back to Dashboard</a>
+    </div>
+
+<script>
+fetch('sample_incidents.json')
+.then(response => response.json())
+.then(data => {
+
+    document.getElementById("totalCount").innerText = data.length;
+
+    let high = 0, medium = 0, low = 0;
+    let sourceMap = {};
+
+    data.forEach(incident => {
+
+        // Count priority
+        if (incident.priority === "High") high++;
+        else if (incident.priority === "Medium") medium++;
+        else low++;
+
+        // Count source
+        if (sourceMap[incident.source]) {
+            sourceMap[incident.source]++;
+        } else {
+            sourceMap[incident.source] = 1;
+        }
+    });
+
+    document.getElementById("highCount").innerText = high;
+    document.getElementById("mediumCount").innerText = medium;
+    document.getElementById("lowCount").innerText = low;
+
+    let sourceList = document.getElementById("sourceList");
+
+    for (let source in sourceMap) {
+        let li = document.createElement("li");
+        li.innerText = source + " : " + sourceMap[source] + " incidents";
+        sourceList.appendChild(li);
+    }
+
+});
+</script>
+
+</body>
+</html>

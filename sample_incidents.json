@@ -1,0 +1,50 @@
+[
+    {
+        "id": "INC001",
+        "source": "Server Monitoring",
+        "urgency": "High",
+        "impact": "Critical",
+        "reliability": "High",
+        "priority": "High"
+    },
+    {
+        "id": "INC002",
+        "source": "Customer Support",
+        "urgency": "Medium",
+        "impact": "Medium",
+        "reliability": "High",
+        "priority": "Medium"
+    },
+    {
+        "id": "INC003",
+        "source": "Payment Gateway",
+        "urgency": "High",
+        "impact": "High",
+        "reliability": "Medium",
+        "priority": "High"
+    },
+    {
+        "id": "INC004",
+        "source": "Security Tool",
+        "urgency": "Low",
+        "impact": "Medium",
+        "reliability": "High",
+        "priority": "Low"
+    },
+    {
+        "id": "INC005",
+        "source": "Server Monitoring",
+        "urgency": "Medium",
+        "impact": "High",
+        "reliability": "High",
+        "priority": "Medium"
+    },
+    {
+        "id": "INC006",
+        "source": "Customer Support",
+        "urgency": "Low",
+        "impact": "Low",
+        "reliability": "Medium",
+        "priority": "Low"
+    }
+]

@@ -1,0 +1,96 @@
+/* ===== Global Styling ===== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to right, #f8f9fa, #e9f2ff);
+    color: #222;
+}
+
+/* ===== Center Container ===== */
+.container {
+    text-align: center;
+    margin-top: 120px;
+}
+
+/* ===== Headings ===== */
+h1 {
+    font-size: 38px;
+    color: #1a1a1a;
+    margin-bottom: 10px;
+}
+
+p {
+    font-size: 18px;
+    color: #444;
+    margin-bottom: 40px;
+}
+
+/* ===== Button Styling ===== */
+button {
+    padding: 14px 30px;
+    margin: 15px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    background-color: #2c7be5;
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+button:hover {
+    background-color: #1a5fd1;
+    transform: translateY(-2px);
+}
+
+/* ===== Card Styling (For Dashboard Pages) ===== */
+.card {
+    background-color: white;
+    padding: 25px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 800px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== Table Styling ===== */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+}
+
+th {
+    background-color: #f1f3f5;
+    font-weight: 600;
+}
+
+tr:hover {
+    background-color: #f9fbff;
+}
+
+/* ===== Priority Colors ===== */
+.high {
+    color: #d9534f;
+    font-weight: bold;
+}
+
+.medium {
+    color: #f0ad4e;
+    font-weight: bold;
+}
+
+.low {
+    color: #5cb85c;
+    font-weight: bold;
+}
